@@ -1,5 +1,9 @@
 # Q-style AI-Generated Custom Icons for iOS
 
+<p align="center">
+  <strong><a href="./README.md">简体中文</a></strong> | <a href="./docs/README.zh-Hant.md">繁體中文</a> | <a href="./docs/README.en.md">English</a> | <a href="./docs/README.ja.md">日本語</a> | <a href="./docs/README.fr.md">Français</a>
+</p>
+
 运用 AI 生图能力，将任意 App 图标转化为画风统一的 Q 版二次元大头图标，用于 DIY iOS 自定义桌面。
 
 Use AI image generation to create custom icons for the iOS system
@@ -86,6 +90,14 @@ Use AI image generation to create custom icons for the iOS system
    - **品牌识别（由图 1 与应用 ID 决定）**：主色映射到眼睛、少量挑染与背景，品牌符号转化为小巧发饰而非生硬贴 Logo。
    - **角色底板（固定模板）**：白色/近白色蓬松头发、呆毛、浅肤色、淡粉腮红、无鼻无嘴的极简五官。
 5. 保存满意的成品图到 iPhone 相册，通过 **快捷指令 → 新建「打开 App」→ 添加到主屏幕** 即可替换桌面图标。
+
+## 有关于此说明多语言翻译
+
+使用了AI翻译可能不准确
+
+## 原作者授权
+
+来自[小黑盒](https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?h_camp=link&h_src=YXBwX3NoYXJl&link_id=0eb67292c5d2&new_post_share_style_v2=1)，已获得作者唯一性授权，请勿在许可证范围外使用，务必遵守许可证内容。
 
 ## License
 
