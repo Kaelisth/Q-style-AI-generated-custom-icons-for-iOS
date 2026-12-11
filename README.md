@@ -62,8 +62,8 @@ Use AI image generation to create custom icons for the iOS system
 
 | 文件 | 说明 |
 | :--- | :--- |
-| [提示词.md](./提示词.md) | 完整的结构化 AI 生图提示词模板，使用时直接复制全文 |
-| [原帖全文.md](./原帖全文.md) | 分享原帖的前言说明与完整提示词 |
+| [02-提示词.md](./02-提示词.md) | 完整的结构化 AI 生图提示词模板，使用时直接复制全文 |
+| [01-原帖全文.md](./01-原帖全文.md) | 分享原帖的前言说明与完整提示词 |
 | [LICENSE.md](./LICENSE.md) | PolyForm Noncommercial License 1.0.0 非商业许可协议 |
 
 ## 推荐工具
@@ -82,7 +82,7 @@ Use AI image generation to create custom icons for the iOS system
 
 ## 使用方法
 
-1. 打开 [提示词.md](./提示词.md) 并复制全部内容。
+1. 打开 [02-提示词.md](./02-提示词.md) 并复制全部内容。
 2. 在提示词顶部的 `输入信息` 中，填好 **`应用 ID：`**（目标 App 名称）。
 3. 在 AI 生图工具中**按顺序上传两张参考图**：
    - **图 1**：目标 App 原版图标

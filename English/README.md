@@ -61,7 +61,7 @@ Turn any app icon into a chibi-style anime portrait for your iPhone Home Screen.
 | File | Contents |
 | --- | --- |
 | [Prompt template](./Prompt.md) | The full, structured image-generation prompt. Copy the entire template when you use it. |
-| [Original post](../原帖全文.md) | The introduction and full prompt from the original post. |
+| [Original post](../01-原帖全文.md) | The introduction and full prompt from the original post. |
 | [License](../LICENSE.md) | The PolyForm Noncommercial License 1.0.0. |
 
 ## Recommended tools

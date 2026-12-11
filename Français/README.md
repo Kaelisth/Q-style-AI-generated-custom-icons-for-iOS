@@ -61,7 +61,7 @@ Transformez l’icône de n’importe quelle app en un portrait chibi à grosse 
 | Fichier | Contenu |
 | :--- | :--- |
 | [Modèle de prompt](./Consigne.md) | Le prompt structuré pour générer les icônes. Copiez-le en entier. |
-| [Texte de la publication originale](../原帖全文.md) | L’introduction de l’auteur et le texte intégral du prompt. |
+| [Texte de la publication originale](../01-原帖全文.md) | L’introduction de l’auteur et le texte intégral du prompt. |
 | [LICENSE.md](../LICENSE.md) | Le texte de la licence non commerciale PolyForm Noncommercial License 1.0.0. |
 
 ## Outils recommandés

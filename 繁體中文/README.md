@@ -63,7 +63,7 @@ Use AI image generation to create custom icons for the iOS system
 | 檔案 | 說明 |
 | :--- | :--- |
 | [提示詞](./提示詞.md) | 完整的 AI 圖像生成提示詞範本，使用時請複製全文。 |
-| [原始貼文](../原帖全文.md) | 原始貼文的前言與完整提示詞。 |
+| [原始貼文](../01-原帖全文.md) | 原始貼文的前言與完整提示詞。 |
 | [LICENSE.md](../LICENSE.md) | PolyForm Noncommercial License 1.0.0 非商業授權條款。 |
 
 ## 建議工具
