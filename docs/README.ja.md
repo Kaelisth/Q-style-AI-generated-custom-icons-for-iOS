@@ -1,7 +1,7 @@
 # AI で作る iOS 用ちびキャラ風カスタムアイコン
 
 <p align="center">
-  <a href="../README.md">简体中文</a> | <a href="./README.zh-Hant.md">繁體中文</a> | <a href="./README.en.md">English</a> | <strong><a href="./README.ja.md">日本語</a></strong> | <a href="./README.fr.md">Français</a>
+  <a href="../README.md">🇨🇳 简体中文</a> | <a href="./README.zh-Hant.md">🇭🇰 繁體中文</a> | <a href="./README.en.md">🇺🇸 English</a> | <strong><a href="./README.ja.md">🇯🇵 日本語</a></strong> | <a href="./README.fr.md">🇫🇷 Français</a>
 </p>
 
 好きなアプリのアイコンを、AI でちびキャラの顔を大きく描いたアニメ風アイコンに変換し、iPhone のホーム画面を同じ絵柄でそろえられます。

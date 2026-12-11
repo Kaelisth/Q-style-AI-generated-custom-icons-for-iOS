@@ -1,7 +1,7 @@
 # AI-Generated Chibi App Icons for iOS
 
 <p align="center">
-  <a href="../README.md">简体中文</a> | <a href="./README.zh-Hant.md">繁體中文</a> | <strong><a href="./README.en.md">English</a></strong> | <a href="./README.ja.md">日本語</a> | <a href="./README.fr.md">Français</a>
+  <a href="../README.md">🇨🇳 简体中文</a> | <a href="./README.zh-Hant.md">🇭🇰 繁體中文</a> | <strong><a href="./README.en.md">🇺🇸 English</a></strong> | <a href="./README.ja.md">🇯🇵 日本語</a> | <a href="./README.fr.md">🇫🇷 Français</a>
 </p>
 
 Turn any app icon into a chibi-style anime portrait for your iPhone Home Screen. The same character appears across the whole set, with a different look for each app.

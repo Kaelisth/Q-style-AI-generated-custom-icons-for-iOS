@@ -1,7 +1,7 @@
 # Icônes chibi personnalisées pour iOS, générées par IA
 
 <p align="center">
-  <a href="../README.md">简体中文</a> | <a href="./README.zh-Hant.md">繁體中文</a> | <a href="./README.en.md">English</a> | <a href="./README.ja.md">日本語</a> | <strong><a href="./README.fr.md">Français</a></strong>
+  <a href="../README.md">🇨🇳 简体中文</a> | <a href="./README.zh-Hant.md">🇭🇰 繁體中文</a> | <a href="./README.en.md">🇺🇸 English</a> | <a href="./README.ja.md">🇯🇵 日本語</a> | <strong><a href="./README.fr.md">🇫🇷 Français</a></strong>
 </p>
 
 Transformez l’icône de n’importe quelle app en un portrait chibi à grosse tête, dans un style manga commun à toute votre série. Vous pouvez ensuite utiliser ces icônes pour personnaliser l’écran d’accueil de votre iPhone.

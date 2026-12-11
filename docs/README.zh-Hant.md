@@ -1,7 +1,7 @@
 # 用 AI 製作 iOS 自訂 Q 版圖示
 
 <p align="center">
-  <a href="../README.md">简体中文</a> | <strong><a href="./README.zh-Hant.md">繁體中文</a></strong> | <a href="./README.en.md">English</a> | <a href="./README.ja.md">日本語</a> | <a href="./README.fr.md">Français</a>
+  <a href="../README.md">🇨🇳 简体中文</a> | <strong><a href="./README.zh-Hant.md">🇭🇰 繁體中文</a></strong> | <a href="./README.en.md">🇺🇸 English</a> | <a href="./README.ja.md">🇯🇵 日本語</a> | <a href="./README.fr.md">🇫🇷 Français</a>
 </p>
 
 用 AI 將任意 App 的圖示變成畫風一致的 Q 版動漫大頭圖，打造自己的 iPhone 主畫面。

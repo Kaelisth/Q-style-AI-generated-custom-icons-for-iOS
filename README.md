@@ -1,7 +1,7 @@
 # Q-style AI-Generated Custom Icons for iOS
 
 <p align="center">
-  <strong><a href="./README.md">简体中文</a></strong> | <a href="./docs/README.zh-Hant.md">繁體中文</a> | <a href="./docs/README.en.md">English</a> | <a href="./docs/README.ja.md">日本語</a> | <a href="./docs/README.fr.md">Français</a>
+  <strong><a href="./README.md">🇨🇳 简体中文</a></strong> | <a href="./docs/README.zh-Hant.md">🇭🇰 繁體中文</a> | <a href="./docs/README.en.md">🇺🇸 English</a> | <a href="./docs/README.ja.md">🇯🇵 日本語</a> | <a href="./docs/README.fr.md">🇫🇷 Français</a>
 </p>
 
 运用 AI 生图能力，将任意 App 图标转化为画风统一的 Q 版二次元大头图标，用于 DIY iOS 自定义桌面。
