@@ -4,9 +4,9 @@
   <a href="../README.md">🇨🇳 简体中文</a> | <strong><a href="./README.md">🇭🇰 繁體中文</a></strong> | <a href="../English/README.md">🇺🇸 English</a> | <a href="../日本語/README.md">🇯🇵 日本語</a> | <a href="../Français/README.md">🇫🇷 Français</a>
 </p>
 
-用 AI 將任意 App 的圖示變成畫風一致的 Q 版動漫大頭圖，打造自己的 iPhone 主畫面。
+用 AI 將各個 App 的圖示畫成風格一致的 Q 版動漫頭像，自訂 iPhone 主畫面。
 
-> **設計原則**是固定角色造型和構圖比例。白髮、呆毛、簡單的五官，以及從左下角探出頭、右上角大面積純色留白的構圖都沿用同一套模板。AI 會依各個 App 的品牌調整配色、眼睛和挑染髮色，並搭配小巧的 Q 版髮飾，讓整套圖示保有一致的畫風。
+> **設計原則**是統一角色造型和構圖比例：白髮角色頂著一撮呆毛，五官極簡，從畫面左下角探出頭，右上方留下大片純色背景。AI 會依各個 App 的品牌配色調整眼睛和挑染髮絲的顏色，並搭配小巧的 Q 版髮飾。
 
 <a name="效果範例"></a>
 
@@ -15,7 +15,7 @@
 ### iPhone 主畫面
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kaelisth/Q-style-AI-generated-custom-icons-for-iOS/0a2369122dee5312e21c69a8b030c0a9ddbfc7ff/b280a8369167b4ce5759e9ded1ee6a8422a3f090c44c7c3f50b71874af0f39ce.webp" alt="iPhone 主畫面資料夾裡的九個自訂圖示" width="240">
+  <img src="https://raw.githubusercontent.com/Kaelisth/Q-style-AI-generated-custom-icons-for-iOS/0a2369122dee5312e21c69a8b030c0a9ddbfc7ff/b280a8369167b4ce5759e9ded1ee6a8422a3f090c44c7c3f50b71874af0f39ce.webp" alt="iPhone 主畫面檔案夾裡的九個自訂圖示" width="240">
 </p>
 
 ### 自訂圖示
@@ -51,7 +51,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kaelisth/Q-style-AI-generated-custom-icons-for-iOS/0a2369122dee5312e21c69a8b030c0a9ddbfc7ff/66343896ddec8913aad5249b9891a90c73d860ccf1f8cbd4e825a47b67db4598.webp" alt="紫色火箭髮夾" width="30%">
+  <img src="https://raw.githubusercontent.com/Kaelisth/Q-style-AI-generated-custom-icons-for-iOS/0a2369122dee5312e21c69a8b030c0a9ddbfc7ff/66343896ddec8913aad5249b9891a90c73d860ccf1f8cbd4e825a47b67db4598.webp" alt="藍紫色背景，白色火箭髮夾帶有紫色外框" width="30%">
   <img src="https://raw.githubusercontent.com/Kaelisth/Q-style-AI-generated-custom-icons-for-iOS/0a2369122dee5312e21c69a8b030c0a9ddbfc7ff/1fe799360e80abafa9df9f1c9d1f896e0ea14b16c6abb6e9447dbfa47c9df3bc.webp" alt="QQ" width="30%">
   <img src="https://raw.githubusercontent.com/Kaelisth/Q-style-AI-generated-custom-icons-for-iOS/0a2369122dee5312e21c69a8b030c0a9ddbfc7ff/f0a227ce1bdaad14331f22bea4021d466021e24f60b2bcd89c926aed07263a9c.webp" alt="嗶哩嗶哩，玫瑰粉紅色" width="30%">
 </p>
@@ -60,38 +60,38 @@
 
 | 檔案 | 說明 |
 | :--- | :--- |
-| [提示詞](./提示詞.md) | 完整的 AI 圖像生成提示詞範本，使用時請複製全文。 |
+| [提示詞](./提示詞.md) | 完整的結構化 AI 圖像生成提示詞範本，使用時請複製全文。 |
 | [原始貼文](../01-原帖全文.md) | 原始貼文的前言與完整提示詞。 |
 | [LICENSE.md](../LICENSE.md) | PolyForm Noncommercial License 1.0.0 非商業授權條款。 |
 
 ## 建議工具
 
-- **AI 圖像生成工具**需支援同時上傳兩張參考圖，且能準確依照較長的中文提示詞生成圖像，例如 **Gemini**、**ChatGPT（GPT Image）**或**即夢 AI**。
-- **iOS 內建的「捷徑」（Shortcuts）**可將生成的圖片設為主畫面上的 App 圖示。
+- **AI 圖像生成工具**需支援同時上傳兩張參考圖，且能準確依照較長的中文提示詞生成圖像，例如 Gemini、ChatGPT（GPT Image）或即夢 AI。
+- iOS 內建的「捷徑」（Shortcuts）可建立用來開啟 App 的捷徑，並讓你自訂捷徑在主畫面上的圖示。
 
 ## 事前準備
 
 為要製作圖示的 App 準備下列資料：
 
-1. **App 名稱**。將 App 的正確名稱填在提示詞開頭的 `應用程式 ID：` 欄位。
-2. **圖 1（App 圖示）**。準備該 App 的高解析度原版圖示（PNG 或 JPG），讓 AI 擷取品牌主色、輔助色和標誌的視覺元素。
-3. **圖 2（成品參考圖）**。這張圖用來固定構圖比例和畫風。實測使用**嗶哩嗶哩的擬人圖示**效果較好。  
-   *這個儲存庫未附參考圖的原始檔，請自行準備。整套圖示都使用同一張圖 2，畫風才會一致。*
+1. **App 名稱**：將 App 的正確名稱填在提示詞開頭的 `應用程式 ID：` 欄位。
+2. **圖 1（App 圖示）**：準備該 App 的高解析度原版圖示（PNG 或 JPG），讓 AI 擷取品牌主色、輔助色和標誌的視覺元素。
+3. **圖 2（成品參考圖）**：這張圖用來固定構圖比例和畫風。建議選用嗶哩嗶哩的擬人化圖示，實測效果較好。  
+   *此儲存庫未附參考圖的原始檔。請自行準備，並固定使用同一張圖 2，讓整套圖示的畫風保持一致。*
 
 ## 使用方法
 
 1. 開啟[提示詞](./提示詞.md)，複製全文。
 2. 在提示詞開頭找到 `輸入資訊`，於 **`應用程式 ID：`** 後面填入 App 名稱。
 3. 在 AI 圖像生成工具中**依序上傳兩張參考圖**。先上傳**圖 1**（App 原版圖示），再上傳**圖 2**（成品參考圖）。
-4. 送出提示詞以生成圖示。如果成品和預期有落差，可以依提示詞中的三組規則微調：
-   - **構圖與畫風（依圖 2）**。角色的大頭從左下角探出，右上角保留一大片純色空間，採用沒有黑色輪廓線的 Q 版平塗畫風。
-   - **品牌辨識（依圖 1 和 App 名稱）**。眼睛、少量挑染的髮絲和背景都採用品牌主色，並將品牌標誌轉化為小巧的髮飾，自然融入角色造型。
-   - **角色造型（固定模板）**。保留白色或近白色的蓬鬆頭髮、呆毛、淺膚色與淡粉紅色腮紅，五官簡化，省略鼻子和嘴巴。
-5. 將滿意的成品儲存到 iPhone 的「照片」。開啟「捷徑」，新增一個包含**「打開 App」**動作的捷徑，選取目標 App，再選擇**「加入主畫面」**，將圖示設為剛儲存的圖片。
+4. 送出提示詞以生成圖示。如果成品和預期有落差，可依提示詞中的三組規則微調：
+   - **構圖與畫風（依圖 2）**：角色的大頭從左下角探出，右上角保留一大片純色空間，採用沒有黑色輪廓線的 Q 版平塗畫風。
+   - **品牌辨識（依圖 1 和 App 名稱）**：眼睛、少量挑染的髮絲和背景都採用品牌主色，並將品牌標誌轉化為小巧的髮飾，自然融入角色造型。
+   - **角色造型（固定範本）**：保留白色或近白色的蓬鬆頭髮、呆毛、淺膚色與淡粉紅色腮紅，五官簡化，省略鼻子和嘴巴。
+5. 將成品儲存到 iPhone 的「照片」。開啟「捷徑」，建立新的捷徑，加入「打開 App」動作並選取目標 App。在捷徑的「詳細資訊」中點選「加入主畫面」。點一下圖示，再點「選擇照片」，選取剛儲存的圖片後點「加入」。
 
-## 關於本說明的多語言翻譯
+## 關於本說明的多語翻譯
 
-本說明使用 AI 翻譯，譯文可能不夠準確。
+本說明以 AI 翻譯，譯文可能有誤。
 
 ## 原作者授權
 

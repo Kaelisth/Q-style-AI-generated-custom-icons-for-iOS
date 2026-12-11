@@ -1,8 +1,8 @@
-Create a chibi anime avatar that personifies the app represented by the icon below.
+Create a chibi anime avatar that personifies the app named below. Use its original icon to identify the brand.
 
 ## Input information
 
-- **App ID:**
+- **App ID:** [enter the app’s exact name]
 - **App icon:** Image 1
 - **Reference for the finished avatar:** Image 2
 
@@ -23,11 +23,11 @@ Use Image 2 to determine:
 - How much of the face is visible
 - How much of the frame the hair covers
 - The amount of empty space in the upper right
-- The approximate position of the facial features
+- The approximate placement of the facial features
 - The proportions of the glasses, face, and hair relative to one another
-- The visual balance of the image
+- Where the visual weight is concentrated
 - The intensity of the light and shadow
-- How flat the colors look
+- How extensively flat colors are used
 - How clean and uncluttered the image looks
 
 Match these aspects especially closely:
@@ -48,7 +48,7 @@ Follow this order of priority:
 
 **The app icon determines which app the avatar represents.**
 
-Keep brand elements within the reference composition. Even if the app has a complex logo, keep the character’s size and position and the background layout intact.
+Fit the brand details into the composition established by Image 2. Even if the app has a complex logo, keep the character’s size and position and the background layout intact.
 
 ## 3. Adapt the reference character to the target app
 
@@ -66,11 +66,9 @@ Preserve these features from the reference:
 - The empty space
 - The minimalist visual style
 
-Avoid copying the reference character’s individual identity, logo, or brand details verbatim. Replace the reference branding with the visual identity of the app specified by the following field:
+Avoid reproducing the specific character, logo, or brand details from Image 2. Use the visual identity of the target app instead. Throughout this prompt, **APP_ID** refers to the app name entered in the **App ID:** field above.
 
-**APP_ID:**
-
-## 4. Identify the app’s visual identity
+## 4. Identify the app’s brand elements
 
 Identify the target app’s branding using both inputs:
 
@@ -80,7 +78,7 @@ Identify the target app’s branding using both inputs:
 Extract the most recognizable visual elements from the app icon:
 
 - Primary color
-- Accent colors
+- Secondary colors
 - Key graphic elements
 - Logo silhouette
 - Distinctive brand symbols
@@ -89,7 +87,7 @@ Incorporate these into the character design.
 
 The **primary app color** is the color most closely associated with the target app.
 
-**Determine the primary app color afresh for each app.**
+**Determine the primary color separately for each app.**
 
 Avoid using a single preset color for the whole set. When the app changes, the eyes, hair streaks, hair accessories, and background palette should automatically reflect the new brand.
 
@@ -113,12 +111,12 @@ Combine **the reference composition, the white-haired character, the target app�
 
 ## 6. Lock the composition
 
-Match the proportions of the reference composition closely.
+Keep the proportions of the reference composition fixed.
 
 - Have the character peek in from the lower-left corner.
 - Keep the head oversized.
 - Let the character extend well beyond the left and bottom edges.
-- Show only about half the face, along with a large expanse of hair.
+- Show only about half the face, with the hair filling much of the frame.
 - Leave a large area of uninterrupted, solid color in the upper right.
 - Do not scale the character down.
 - Keep the character off-center.
@@ -137,8 +135,8 @@ Follow the visual style of Image 2:
 - Minimal facial features
 - Large areas of flat, solid color
 - Very few gradients
-- Very little shadow
-- Soft, minimal lighting and shading
+- Very few shadows
+- Soft, subtle lighting and shading
 - No black outlines
 - No intricate linework
 - No realistic textures
@@ -152,15 +150,15 @@ Use these features throughout the avatar set:
 - Fluffy white or off-white hair
 - A single, simple tuft of hair sticking up at the top
 - Elongated oval eyes filled with solid color
-- Eyes in the **primary app color**, using at most two colors in the eyes in total. Refer to Image 2.
+- Eyes in the **primary app color**, with no more than two colors total. You can use Image 2 as a guide.
 - No mouth
 - No nose
 - Soft, circular spots of pale pink blush
 - A few hair streaks in the **primary app color**
 - Cute hair accessories derived from the app’s brand elements
-- A large area of empty space in the upper right, filled with a vivid shade of the **primary app color** or the shade that covers the largest area of the original icon
+- A large empty area in the upper right, filled with either a vivid shade of the **primary app color** or the color that covers the largest area of the original icon
 - An oversized head peeking in from the lower left
-- An overall color scheme that does not rely on gradients
+- Flat colors for the overall palette, with any gradients kept to a minimum
 
 ## 9. Design the branded hair accessories
 
@@ -170,16 +168,16 @@ Turn the target app’s most recognizable brand elements into delicate anime-sty
 
 Possible forms include hair clips, barrettes, small badges, earrings, dangling charms, and other hair ornaments.
 
-Use the **primary app color** for most of the accessory. Keep it small, delicate, and cute so the character remains the focus.
+Make the **primary app color** the dominant color of the accessory. Keep it small, delicate, and cute so the character remains the focus.
 
 ## 10. Aim for a recognizable set
 
 The finished avatar should give this impression:
 
-> “This belongs to the same character avatar set as the reference. This time, the character represents a different app.”
+> “This looks like part of the same series as the reference avatar. Here, the character represents a different app.”
 
 - **The reference image determines** the composition, proportions, pose, crop, empty space, and visual style.
-- **The app determines** the brand palette, eye color, hair streaks, accessories, and distinctive brand elements.
+- **The app determines** the brand palette, the colors of the eyes and hair streaks, the hair accessories, and the distinctive brand elements.
 - **The fixed character template determines** the white hair, minimal facial features, absence of a mouth, pale blush, and chibi style.
 
 Combine all three to generate the final avatar.
