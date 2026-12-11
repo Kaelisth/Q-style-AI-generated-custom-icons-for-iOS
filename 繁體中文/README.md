@@ -6,8 +6,6 @@
 
 用 AI 將任意 App 的圖示變成畫風一致的 Q 版動漫大頭圖，打造自己的 iPhone 主畫面。
 
-Use AI image generation to create custom icons for the iOS system
-
 > **設計原則**是固定角色造型和構圖比例。白髮、呆毛、簡單的五官，以及從左下角探出頭、右上角大面積純色留白的構圖都沿用同一套模板。AI 會依各個 App 的品牌調整配色、眼睛和挑染髮色，並搭配小巧的 Q 版髮飾，讓整套圖示保有一致的畫風。
 
 <a name="效果範例"></a>

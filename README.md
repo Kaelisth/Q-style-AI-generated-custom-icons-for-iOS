@@ -6,8 +6,6 @@
 
 运用 AI 生图能力，将任意 App 图标转化为画风统一的 Q 版二次元大头图标，用于 DIY iOS 自定义桌面。
 
-Use AI image generation to create custom icons for the iOS system
-
 > **核心思路**：固定角色模板与构图比例（白发、呆毛、极简五官、左下角探头、右上角大面积纯色留白），仅根据目标 App 自动替换品牌配色、眼睛/挑染颜色以及 Q 版小发饰，从而让整套 iOS 主屏幕图标保持高度一致的视觉风格。
 
 <a name="示例效果"></a>
