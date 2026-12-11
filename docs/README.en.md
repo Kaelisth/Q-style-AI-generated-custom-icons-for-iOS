@@ -8,7 +8,9 @@ Turn any app icon into a chibi-style anime portrait for your iPhone Home Screen.
 
 > The white-haired character, with a single tuft of hair and simple facial features, peeks in from the lower left. The upper right stays open, filled with a solid color. The image generator keeps these proportions and varies the brand palette, eye color, hair streaks, and small hair accessories to match each app.
 
-## Examples
+<a name="examples"></a>
+
+## Examples (for reference only, as AI-generated results may vary)
 
 ### On the iPhone Home Screen
 
@@ -58,27 +60,27 @@ Turn any app icon into a chibi-style anime portrait for your iPhone Home Screen.
 
 | File | Contents |
 | --- | --- |
-| [Prompt template](../提示词.md) | The full, structured image-generation prompt. Copy the entire template when you use it. |
+| [Prompt template](../Prompt.md) | The full, structured image-generation prompt. Copy the entire template when you use it. |
 | [Original post](../原帖全文.md) | The introduction and full prompt from the original post. |
 | [License](../LICENSE.md) | The PolyForm Noncommercial License 1.0.0. |
 
 ## Recommended tools
 
-- **Image generation.** Use a tool that can take two reference images at once and closely follow a long prompt in Chinese. Options include Gemini, ChatGPT (GPT Image), and Jimeng AI.
+- **Image generation.** Use a tool that can take two reference images at once and closely follow a long, detailed prompt. Options include Gemini, ChatGPT (GPT Image), and Jimeng AI.
 - **Home Screen icons.** The Shortcuts app on iOS lets you use the generated image as the Home Screen icon for a shortcut that opens the app.
 
 ## What to prepare
 
 Gather the following for each app you want to customize.
 
-1. **App name.** Enter the app’s exact name in the `应用 ID：` field at the start of the prompt.
+1. **App name.** Enter the app’s exact name in the `App ID:` field at the start of the prompt.
 2. **Image 1 — original app icon.** Use a high-resolution PNG or JPG of the original icon. It supplies the primary and accent colors and the visual elements of the logo.
 3. **Image 2 — style reference.** Choose an image that sets the composition, proportions, and drawing style. A Bilibili icon drawn as a character worked well in testing. The original reference image is not included in this repository. Choose your own and use the same Image 2 throughout the set.
 
 ## How to make an icon
 
-1. Open the [prompt template](../提示词.md) and copy the full text.
-2. At the top of the prompt, find `输入信息` (“Input information”) and enter the app’s name after `应用 ID：`.
+1. Open the [prompt template](../Prompt.md) and copy the full text.
+2. At the top of the prompt, find `Input information` and enter the app’s name after `App ID:`.
 3. Upload the two reference images **in this order**. Image 1 is the original app icon. Image 2 is the style reference for the result.
 4. Submit the prompt. If the result needs adjusting, use the three groups of instructions in the template.
    - **Composition and style (Image 2).** Let the head fill the lower left and leave a large, solid-color area in the upper right. Use flat colors for the chibi character and omit black outlines.

@@ -8,7 +8,9 @@ Transformez l’icône de n’importe quelle app en un portrait chibi à grosse 
 
 > **Le principe.** Gardez le même personnage et le même cadrage. Une tête aux cheveux blancs, avec une mèche rebelle et des traits très simples, dépasse du coin inférieur gauche. Un large espace de couleur unie occupe le coin supérieur droit. Pour chaque app, l’IA adapte la palette à la marque, colore les yeux et quelques mèches, puis décline le symbole de la marque en petit accessoire pour les cheveux. Les icônes restent ainsi reconnaissables tout en formant un ensemble cohérent.
 
-## Exemples
+<a name="exemples"></a>
+
+## Exemples (à titre indicatif, le rendu final dépend de l’IA)
 
 ### Sur l’écran d’accueil de l’iPhone
 
@@ -58,28 +60,28 @@ Transformez l’icône de n’importe quelle app en un portrait chibi à grosse 
 
 | Fichier | Contenu |
 | :--- | :--- |
-| [Modèle de prompt](../提示词.md) | Le prompt structuré pour générer les icônes. Copiez-le en entier. |
+| [Modèle de prompt](../Consigne.md) | Le prompt structuré pour générer les icônes. Copiez-le en entier. |
 | [Texte de la publication originale](../原帖全文.md) | L’introduction de l’auteur et le texte intégral du prompt. |
 | [LICENSE.md](../LICENSE.md) | Le texte de la licence non commerciale PolyForm Noncommercial License 1.0.0. |
 
 ## Outils recommandés
 
-- **Génération d’images.** Choisissez un outil multimodal capable de prendre **deux images de référence à la fois** et de suivre des instructions détaillées en chinois. Gemini, ChatGPT (GPT Image) et Jimeng AI (即梦 AI) en sont des exemples.
+- **Génération d’images.** Choisissez un outil multimodal capable de prendre **deux images de référence à la fois** et de suivre des instructions longues et détaillées. Gemini, ChatGPT (GPT Image) et Jimeng AI (即梦 AI) en sont des exemples.
 - **Personnalisation de l’écran d’accueil.** L’app **Raccourcis**, intégrée à iOS, permet d’utiliser une image générée comme icône pour ouvrir une app depuis l’écran d’accueil.
 
 ## Éléments à préparer
 
 Pour chaque app, préparez les éléments suivants.
 
-1. **Nom de l’app.** Relevez son nom exact. C’est la valeur à saisir dans le champ `应用 ID：` au début du prompt.
+1. **Nom de l’app.** Relevez son nom exact. C’est la valeur à saisir dans le champ `Identifiant de l’app :` au début du prompt.
 2. **Image 1 — Icône de l’app.** Choisissez une version haute définition de l’icône d’origine, au format PNG ou JPG. Elle fournit les couleurs principales et secondaires de la marque ainsi que les éléments visuels de son logo.
 3. **Image 2 — Référence de style.** Choisissez une image qui servira de modèle pour le cadrage, les proportions et le style du dessin. L’icône de Bilibili sous forme de personnage a donné de bons résultats lors des essais.  
    *Le fichier original de cette image de référence n’est pas fourni dans le dépôt. Choisissez votre propre image 2 et conservez-la pour toute la série.*
 
 ## Mode d’emploi
 
-1. Ouvrez le [modèle de prompt](../提示词.md) et copiez son contenu en entier.
-2. Au début du prompt, dans la section `输入信息`, saisissez le nom de l’app dans le champ **`应用 ID：`**.
+1. Ouvrez le [modèle de prompt](../Consigne.md) et copiez son contenu en entier.
+2. Au début du prompt, dans la section `Informations à fournir`, saisissez le nom de l’app dans le champ **`Identifiant de l’app :`**.
 3. Importez les deux images de référence **dans cet ordre** dans votre outil de génération d’images.
    - **Image 1** — l’icône d’origine de l’app.
    - **Image 2** — l’image de référence pour le style et le cadrage.
