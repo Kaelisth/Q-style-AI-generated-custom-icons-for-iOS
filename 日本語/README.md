@@ -1,7 +1,7 @@
 # AI で作る iOS 用ちびキャラ風カスタムアイコン
 
 <p align="center">
-  <a href="../README.md">🇨🇳 简体中文</a> | <a href="./README.zh-Hant.md">🇭🇰 繁體中文</a> | <a href="./README.en.md">🇺🇸 English</a> | <strong><a href="./README.ja.md">🇯🇵 日本語</a></strong> | <a href="./README.fr.md">🇫🇷 Français</a>
+  <a href="../README.md">🇨🇳 简体中文</a> | <a href="../繁體中文/README.md">🇭🇰 繁體中文</a> | <a href="../English/README.md">🇺🇸 English</a> | <strong><a href="./README.md">🇯🇵 日本語</a></strong> | <a href="../Français/README.md">🇫🇷 Français</a>
 </p>
 
 好きなアプリのアイコンを、AI でちびキャラの顔を大きく描いたアニメ風アイコンに変換し、iPhone のホーム画面を同じ絵柄でそろえられます。
@@ -60,7 +60,7 @@
 
 | ファイル | 内容 |
 | --- | --- |
-| [プロンプト.md](../プロンプト.md) | AI 画像生成用のプロンプトテンプレート。全文をコピーして使います。 |
+| [プロンプト.md](./プロンプト.md) | AI 画像生成用のプロンプトテンプレート。全文をコピーして使います。 |
 | [原帖全文.md](../原帖全文.md) | 元の投稿の前書きとプロンプト全文。 |
 | [LICENSE.md](../LICENSE.md) | 非商用ライセンス「PolyForm Noncommercial License 1.0.0」の本文。 |
 
@@ -78,7 +78,7 @@
 
 ## 使い方
 
-1. [プロンプトのテンプレート](../プロンプト.md)を開き、全文をコピーします。
+1. [プロンプトのテンプレート](./プロンプト.md)を開き、全文をコピーします。
 2. プロンプトの冒頭にある `入力情報`の **`アプリID：`** 欄に対象のアプリ名を入力します。
 3. 画像生成ツールに、次の順序で参考画像をアップロードします。
    - **画像1**　対象アプリのオリジナルアイコン

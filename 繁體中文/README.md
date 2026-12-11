@@ -1,7 +1,7 @@
 # 用 AI 製作 iOS 自訂 Q 版圖示
 
 <p align="center">
-  <a href="../README.md">🇨🇳 简体中文</a> | <strong><a href="./README.zh-Hant.md">🇭🇰 繁體中文</a></strong> | <a href="./README.en.md">🇺🇸 English</a> | <a href="./README.ja.md">🇯🇵 日本語</a> | <a href="./README.fr.md">🇫🇷 Français</a>
+  <a href="../README.md">🇨🇳 简体中文</a> | <strong><a href="./README.md">🇭🇰 繁體中文</a></strong> | <a href="../English/README.md">🇺🇸 English</a> | <a href="../日本語/README.md">🇯🇵 日本語</a> | <a href="../Français/README.md">🇫🇷 Français</a>
 </p>
 
 用 AI 將任意 App 的圖示變成畫風一致的 Q 版動漫大頭圖，打造自己的 iPhone 主畫面。
@@ -62,7 +62,7 @@ Use AI image generation to create custom icons for the iOS system
 
 | 檔案 | 說明 |
 | :--- | :--- |
-| [提示詞](../提示詞.md) | 完整的 AI 圖像生成提示詞範本，使用時請複製全文。 |
+| [提示詞](./提示詞.md) | 完整的 AI 圖像生成提示詞範本，使用時請複製全文。 |
 | [原始貼文](../原帖全文.md) | 原始貼文的前言與完整提示詞。 |
 | [LICENSE.md](../LICENSE.md) | PolyForm Noncommercial License 1.0.0 非商業授權條款。 |
 
@@ -82,7 +82,7 @@ Use AI image generation to create custom icons for the iOS system
 
 ## 使用方法
 
-1. 開啟[提示詞](../提示詞.md)，複製全文。
+1. 開啟[提示詞](./提示詞.md)，複製全文。
 2. 在提示詞開頭找到 `輸入資訊`，於 **`應用程式 ID：`** 後面填入 App 名稱。
 3. 在 AI 圖像生成工具中**依序上傳兩張參考圖**。先上傳**圖 1**（App 原版圖示），再上傳**圖 2**（成品參考圖）。
 4. 送出提示詞以生成圖示。如果成品和預期有落差，可以依提示詞中的三組規則微調：

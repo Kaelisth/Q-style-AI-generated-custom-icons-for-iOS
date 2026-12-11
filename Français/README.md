@@ -1,7 +1,7 @@
 # Icônes chibi personnalisées pour iOS, générées par IA
 
 <p align="center">
-  <a href="../README.md">🇨🇳 简体中文</a> | <a href="./README.zh-Hant.md">🇭🇰 繁體中文</a> | <a href="./README.en.md">🇺🇸 English</a> | <a href="./README.ja.md">🇯🇵 日本語</a> | <strong><a href="./README.fr.md">🇫🇷 Français</a></strong>
+  <a href="../README.md">🇨🇳 简体中文</a> | <a href="../繁體中文/README.md">🇭🇰 繁體中文</a> | <a href="../English/README.md">🇺🇸 English</a> | <a href="../日本語/README.md">🇯🇵 日本語</a> | <strong><a href="./README.md">🇫🇷 Français</a></strong>
 </p>
 
 Transformez l’icône de n’importe quelle app en un portrait chibi à grosse tête, dans un style manga commun à toute votre série. Vous pouvez ensuite utiliser ces icônes pour personnaliser l’écran d’accueil de votre iPhone.
@@ -60,7 +60,7 @@ Transformez l’icône de n’importe quelle app en un portrait chibi à grosse 
 
 | Fichier | Contenu |
 | :--- | :--- |
-| [Modèle de prompt](../Consigne.md) | Le prompt structuré pour générer les icônes. Copiez-le en entier. |
+| [Modèle de prompt](./Consigne.md) | Le prompt structuré pour générer les icônes. Copiez-le en entier. |
 | [Texte de la publication originale](../原帖全文.md) | L’introduction de l’auteur et le texte intégral du prompt. |
 | [LICENSE.md](../LICENSE.md) | Le texte de la licence non commerciale PolyForm Noncommercial License 1.0.0. |
 
@@ -80,7 +80,7 @@ Pour chaque app, préparez les éléments suivants.
 
 ## Mode d’emploi
 
-1. Ouvrez le [modèle de prompt](../Consigne.md) et copiez son contenu en entier.
+1. Ouvrez le [modèle de prompt](./Consigne.md) et copiez son contenu en entier.
 2. Au début du prompt, dans la section `Informations à fournir`, saisissez le nom de l’app dans le champ **`Identifiant de l’app :`**.
 3. Importez les deux images de référence **dans cet ordre** dans votre outil de génération d’images.
    - **Image 1** — l’icône d’origine de l’app.

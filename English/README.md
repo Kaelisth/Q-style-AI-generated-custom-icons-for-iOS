@@ -1,7 +1,7 @@
 # AI-Generated Chibi App Icons for iOS
 
 <p align="center">
-  <a href="../README.md">🇨🇳 简体中文</a> | <a href="./README.zh-Hant.md">🇭🇰 繁體中文</a> | <strong><a href="./README.en.md">🇺🇸 English</a></strong> | <a href="./README.ja.md">🇯🇵 日本語</a> | <a href="./README.fr.md">🇫🇷 Français</a>
+  <a href="../README.md">🇨🇳 简体中文</a> | <a href="../繁體中文/README.md">🇭🇰 繁體中文</a> | <strong><a href="./README.md">🇺🇸 English</a></strong> | <a href="../日本語/README.md">🇯🇵 日本語</a> | <a href="../Français/README.md">🇫🇷 Français</a>
 </p>
 
 Turn any app icon into a chibi-style anime portrait for your iPhone Home Screen. The same character appears across the whole set, with a different look for each app.
@@ -60,7 +60,7 @@ Turn any app icon into a chibi-style anime portrait for your iPhone Home Screen.
 
 | File | Contents |
 | --- | --- |
-| [Prompt template](../Prompt.md) | The full, structured image-generation prompt. Copy the entire template when you use it. |
+| [Prompt template](./Prompt.md) | The full, structured image-generation prompt. Copy the entire template when you use it. |
 | [Original post](../原帖全文.md) | The introduction and full prompt from the original post. |
 | [License](../LICENSE.md) | The PolyForm Noncommercial License 1.0.0. |
 
@@ -79,7 +79,7 @@ Gather the following for each app you want to customize.
 
 ## How to make an icon
 
-1. Open the [prompt template](../Prompt.md) and copy the full text.
+1. Open the [prompt template](./Prompt.md) and copy the full text.
 2. At the top of the prompt, find `Input information` and enter the app’s name after `App ID:`.
 3. Upload the two reference images **in this order**. Image 1 is the original app icon. Image 2 is the style reference for the result.
 4. Submit the prompt. If the result needs adjusting, use the three groups of instructions in the template.
